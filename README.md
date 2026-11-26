@@ -2,7 +2,7 @@ ShopEase – E-Commerce Shopping Website
 
 Live Demo
 
-🌐 https://ecommerce-shopping-website-1-kdhr.onrender.com
+🌐 https://ecommerce-shopping-website-2.onrender.com
 
 Source Code
 
