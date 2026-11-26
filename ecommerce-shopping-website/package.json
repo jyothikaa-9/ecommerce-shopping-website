@@ -1,0 +1,8 @@
+{
+  "name": "ecommerce-shopping-website",
+  "version": "1.0.0",
+  "description": "A simple full-stack e-commerce shopping website",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "dev": "node server.js" },
+  "dependencies": { "express": "^4.21.2" }
+}

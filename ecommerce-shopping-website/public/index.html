@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEase | Online Shopping</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">S</span> ShopEase</a>
+    <div class="search-wrap">
+      <span>⌕</span>
+      <input id="searchInput" type="search" placeholder="Search for products..." aria-label="Search products">
+    </div>
+    <button class="cart-button" id="cartButton">🛒 Cart <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">YOUR EVERYDAY MARKETPLACE</p>
+        <h1>Find what you love.<br><span>Shop with ease.</span></h1>
+        <p class="hero-copy">Discover useful products at prices you'll love.</p>
+        <a href="#products" class="shop-now">Shop now <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-circle"></div>
+        <div class="shopping-bag">🛍️</div>
+        <span class="float-item item-one">🎧</span>
+        <span class="float-item item-two">👟</span>
+        <span class="float-item item-three">⌚</span>
+      </div>
+    </section>
+
+    <section class="products-section" id="products">
+      <div class="section-heading">
+        <div><p class="eyebrow">OUR COLLECTION</p><h2>Popular products</h2></div>
+        <span id="resultCount" class="result-count"></span>
+      </div>
+      <nav class="filters" aria-label="Product categories">
+        <button class="filter active" data-category="All">All products</button>
+        <button class="filter" data-category="Electronics">Electronics</button>
+        <button class="filter" data-category="Fashion">Fashion</button>
+        <button class="filter" data-category="Home">Home</button>
+      </nav>
+      <div id="productGrid" class="product-grid">
+        <p class="loading">Loading products...</p>
+      </div>
+    </section>
+  </main>
+
+  <footer><span class="brand"><span class="brand-mark">S</span> ShopEase</span><p>Simple shopping. Happy living.</p><small>© 2026 ShopEase. Student project.</small></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-panel" id="cartPanel" aria-label="Shopping cart">
+    <div class="panel-head"><div><p class="eyebrow">YOUR ITEMS</p><h2>Shopping cart</h2></div><button class="close-button" id="closeCart" aria-label="Close cart">×</button></div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-bottom">
+      <div class="subtotal-line"><span>Subtotal</span><strong id="cartSubtotal">₹0</strong></div>
+      <p class="tax-note">5% tax will be added when generating your bill.</p>
+      <button class="checkout-button" id="checkoutButton">Generate bill <span>→</span></button>
+    </div>
+  </aside>
+
+  <div class="modal" id="billModal" role="dialog" aria-modal="true" aria-labelledby="billTitle">
+    <div class="bill-card">
+      <button class="close-button bill-close" id="closeBill" aria-label="Close bill">×</button>
+      <div id="billContent"></div>
+      <div class="bill-actions"><button class="secondary-button" id="printBill">Print bill</button><button class="checkout-button" id="doneButton">Done</button></div>
+    </div>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
